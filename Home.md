@@ -2,6 +2,6 @@ Welcome to the Crazy4Biomedicine 2024!
 
 We will be working entirely with command-line tools, public databases, and interactive web servers. That is to say, we will not touch a bench or a pipette today. But do not worry if you have no idea about programming! I have created executable scripts so that the hardest parts are made easier. If you're curious about them, you can always dig into this repository and read the code to understand how it's done, and I will be super happy to answer your questions! But if code bores you, I hope you still find this practical entertaining :)
 
-# Investigating a disease outbreak
+**Investigating a disease outbreak**
 
-In this practical, we will investigate an outbreak of Influenza A. The scenario I propose to you is based on real sequence data taken from public repositories,
+In this practical, we will investigate an outbreak of Influenza A. The scenario I propose to you is based on real sequence data taken from public repositories. 
