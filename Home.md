@@ -4,4 +4,4 @@ We will be working entirely with command-line tools, public databases, and inter
 
 # Investigating a disease outbreak
 
-
+In this practical, we will investigate an outbreak of Influenza A. The scenario I propose to you is based on real sequence data taken from public repositories,
