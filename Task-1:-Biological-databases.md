@@ -4,7 +4,7 @@ You work in a hospital doing epidemiological surveillance of infectious diseases
 
 The first thing we will do is inspect the file he has sent you. For that, download the `Patientseqs.fasta` file with the following command:
 
-`wget https://github.com/saimanzano/Crazy_Biomedicine/blob/master/data/Patientseqs.fasta` 
+`wget https://raw.githubusercontent.com/saimanzano/Crazy_Biomedicine/refs/heads/master/data/Patientseqs.fasta` 
 
 and then open it with the `head` command. 
 
