@@ -17,8 +17,5 @@ and then open it with the `head` command.
 ## Search the sequences
 
 We will now use BLAST to see
-
-## Generate our first gene tree
-
-I have pre-generated a sampling of Alpha, Beta and Gammainfluenza viruses. We will now run our first tree inference! Woo!
+¡
 
