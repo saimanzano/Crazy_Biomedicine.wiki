@@ -32,7 +32,7 @@ To do so:
 4. Paste the sequences in the box 
 
 
-** Questions **
+**Questions**
 
 1. What viral species (look under 'Scientific name') is the closest hit for each sequence?
 2. What percentage identity do they have to the best hit?
