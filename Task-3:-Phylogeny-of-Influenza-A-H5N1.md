@@ -1,5 +1,8 @@
 We will now try to understand where the outbreak came from by looking at the phylogeny of influenza. For this, we will access the [GISAID database](https://gisaid.org/phylogeny-influenza/). We will click on "HPAI H5N1 USA". "HPAI" stands for "Highly Pathogenic Avian Influenza".
 
+![image](https://github.com/user-attachments/assets/04f3d5eb-c6ca-4de2-89ab-1ec872902201)
+
+
 Our colleague in Colorado gave notice of her patients to the National Institute of Health and uploaded the sequences she sent us to NCBI. Since it is a public database, they have been picked up by the GISAID initiative and placed in the phylogenetic tree of influenza so that other scientist can use them to research. 
 
 1. Search for our first sequence (A/Colorado/139/2024). 
